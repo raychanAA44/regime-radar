@@ -1,0 +1,224 @@
+{
+  "generated_at": "2026-12-04T04:20:22Z",
+  "mode": "live",
+  "source": "CoinMarketCap Pro API",
+  "global": {
+    "total_market_cap_usd": 1854741199986.7927,
+    "total_volume_24h_usd": 241827427289.76,
+    "total_market_cap_24h_change": -8.92133564,
+    "btc_dominance": 56.048789361445,
+    "eth_dominance": 10.416275479396
+  },
+  "coins": [
+    {
+      "rank": 1,
+      "name": "Bitcoin",
+      "symbol": "BTC",
+      "price_usd": 51617.436957724225,
+      "percent_change_1h": -0.942043669992,
+      "percent_change_24h": -12.653411233747,
+      "percent_change_7d": -15.900872401278,
+      "market_cap_usd": 1038538960281.6395
+    },
+    {
+      "rank": 2,
+      "name": "Ethereum",
+      "symbol": "ETH",
+      "price_usd": 1578.5473100511263,
+      "percent_change_1h": -0.684986417586,
+      "percent_change_24h": -4.75381678229,
+      "percent_change_7d": -8.701770607655,
+      "market_cap_usd": 193019516074.14612
+    },
+    {
+      "rank": 3,
+      "name": "Tether USDt",
+      "symbol": "USDT",
+      "price_usd": 0.9981885268190436,
+      "percent_change_1h": 0.031797924687,
+      "percent_change_24h": -0.052848006898,
+      "percent_change_7d": -0.042995835992,
+      "market_cap_usd": 172365178577.2748
+    },
+    {
+      "rank": 4,
+      "name": "USDC",
+      "symbol": "USDC",
+      "price_usd": 0.9996901612527375,
+      "percent_change_1h": 0.006560216996,
+      "percent_change_24h": -0.00976835344,
+      "percent_change_7d": -0.012197948801,
+      "market_cap_usd": 68355150301.50256
+    },
+    {
+      "rank": 5,
+      "name": "BNB",
+      "symbol": "BNB",
+      "price_usd": 508.69111207231043,
+      "percent_change_1h": -0.855638523955,
+      "percent_change_24h": -9.420435227828,
+      "percent_change_7d": -9.670969611528,
+      "market_cap_usd": 66897652694.010216
+    },
+    {
+      "rank": 6,
+      "name": "XRP",
+      "symbol": "XRP",
+      "price_usd": 0.841869713066849,
+      "percent_change_1h": -1.045744282734,
+      "percent_change_24h": -9.308750718532,
+      "percent_change_7d": -12.270329332983,
+      "market_cap_usd": 53472707670.50194
+    },
+    {
+      "rank": 7,
+      "name": "Solana",
+      "symbol": "SOL",
+      "price_usd": 67.6095255505256,
+      "percent_change_1h": -1.010311171375,
+      "percent_change_24h": -4.943926673922,
+      "percent_change_7d": -6.974048310983,
+      "market_cap_usd": 40088891080.76679
+    },
+    {
+      "rank": 8,
+      "name": "TRON",
+      "symbol": "TRX",
+      "price_usd": 0.2805153930586816,
+      "percent_change_1h": 0.037229485741,
+      "percent_change_24h": -3.444864727028,
+      "percent_change_7d": -7.926121565224,
+      "market_cap_usd": 26668830588.536674
+    },
+    {
+      "rank": 9,
+      "name": "Hyperliquid",
+      "symbol": "HYPE",
+      "price_usd": 63.11663556424392,
+      "percent_change_1h": -1.072137069853,
+      "percent_change_24h": -2.608506500573,
+      "percent_change_7d": -5.004840933582,
+      "market_cap_usd": 15841137184.911188
+    },
+    {
+      "rank": 10,
+      "name": "Zcash",
+      "symbol": "ZEC",
+      "price_usd": 908.1044471003839,
+      "percent_change_1h": -1.032956575472,
+      "percent_change_24h": 16.684218495961,
+      "percent_change_7d": 19.611810732926,
+      "market_cap_usd": 15434217230.98693
+    },
+    {
+      "rank": 11,
+      "name": "Dogecoin",
+      "symbol": "DOGE",
+      "price_usd": 0.05574667294085935,
+      "percent_change_1h": -0.511580959817,
+      "percent_change_24h": -3.639454038329,
+      "percent_change_7d": -3.358847268872,
+      "market_cap_usd": 8752934678.91134
+    },
+    {
+      "rank": 12,
+      "name": "UNUS SED LEO",
+      "symbol": "LEO",
+      "price_usd": 9.179651269566877,
+      "percent_change_1h": 0.039153690619,
+      "percent_change_24h": -1.568518048662,
+      "percent_change_7d": 0.950227888532,
+      "market_cap_usd": 8443974298.014895
+    },
+    {
+      "rank": 13,
+      "name": "Monero",
+      "symbol": "XMR",
+      "price_usd": 350.8726088534696,
+      "percent_change_1h": -0.417539600856,
+      "percent_change_24h": -10.761330301894,
+      "percent_change_7d": -24.605021992529,
+      "market_cap_usd": 6610201830.892262
+    },
+    {
+      "rank": 14,
+      "name": "Chainlink",
+      "symbol": "LINK",
+      "price_usd": 8.515082764951602,
+      "percent_change_1h": -0.579636042654,
+      "percent_change_24h": -4.207252243727,
+      "percent_change_7d": -10.603671905266,
+      "market_cap_usd": 6529790966.4685755
+    },
+    {
+      "rank": 15,
+      "name": "Cardano",
+      "symbol": "ADA",
+      "price_usd": 0.1394578580728118,
+      "percent_change_1h": -0.612218466899,
+      "percent_change_24h": -3.952727648258,
+      "percent_change_7d": -7.904452774694,
+      "market_cap_usd": 5136911262.786464
+    },
+    {
+      "rank": 16,
+      "name": "Ethena USDe",
+      "symbol": "USDe",
+      "price_usd": 0.9993304860606813,
+      "percent_change_1h": 0.026664652712,
+      "percent_change_24h": -0.028296531318,
+      "percent_change_7d": -0.048913806364,
+      "market_cap_usd": 4715669420.173877
+    },
+    {
+      "rank": 17,
+      "name": "NEAR Protocol",
+      "symbol": "NEAR",
+      "price_usd": 3.3267226316287943,
+      "percent_change_1h": -0.946417166419,
+      "percent_change_24h": 1.453088166962,
+      "percent_change_7d": 6.945171252337,
+      "market_cap_usd": 4369371337.406883
+    },
+    {
+      "rank": 18,
+      "name": "Dai",
+      "symbol": "DAI",
+      "price_usd": 0.9997212460567368,
+      "percent_change_1h": 0.040209543463,
+      "percent_change_24h": 0.021358327655,
+      "percent_change_7d": -0.005457973975,
+      "market_cap_usd": 4283191988.007049
+    },
+    {
+      "rank": 19,
+      "name": "Stellar",
+      "symbol": "XLM",
+      "price_usd": 0.11444379165381888,
+      "percent_change_1h": -0.633275196102,
+      "percent_change_24h": -5.373628301585,
+      "percent_change_7d": -10.684786348561,
+      "market_cap_usd": 4064838629.100454
+    },
+    {
+      "rank": 20,
+      "name": "Bitcoin Cash",
+      "symbol": "BCH",
+      "price_usd": 201.8772576626888,
+      "percent_change_1h": -0.702693475563,
+      "percent_change_24h": -5.61582936581,
+      "percent_change_7d": -6.5834464757,
+      "market_cap_usd": 4062905983.747651
+    }
+  ],
+  "regime": {
+    "breadth": 0.15,
+    "momentum": -1.0,
+    "score": -0.82,
+    "label": "Risk-Off"
+  },
+  "fear_greed": {
+    "value": 5,
+    "classification": "Extreme fear"
+  }
+}

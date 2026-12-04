@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>Regime Radar · Risk-Off</title>
+<style>
+
+:root {
+  --bg: #070b10;
+  --panel: #0f151d;
+  --panel-2: #131b26;
+  --border: #1f2a37;
+  --text: #e7eef7;
+  --muted: #8b9bb0;
+  --pos: #45d19a;
+  --neg: #ff7b72;
+  --neutral: #f2c14e;
+}
+* { box-sizing: border-box; }
+html { color-scheme: dark; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: radial-gradient(1100px 560px at 50% -12%, #111d2e 0%, #070b10 58%, #05080c 100%);
+  color: var(--text);
+  font: 15px/1.55 ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+.wrap { width: min(1120px, 100%); margin: 0 auto; padding: 44px 22px 32px; }
+.eyebrow { color: var(--muted); font-size: 11.5px; letter-spacing: .16em; text-transform: uppercase; }
+header { margin-bottom: 26px; }
+h1 { margin: 7px 0 6px; font-size: clamp(30px, 4vw, 40px); letter-spacing: -.025em; line-height: 1.1; }
+.tagline { margin: 0; color: var(--muted); font-size: 14px; max-width: 640px; }
+.hero {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 28px 40px;
+  padding: 28px 30px;
+  margin-bottom: 16px;
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  background: linear-gradient(150deg, var(--panel-2), var(--panel));
+  box-shadow: 0 28px 70px -40px rgba(0, 0, 0, .9);
+}
+.hero.risk-on { border-color: rgba(69, 209, 154, .4); box-shadow: 0 28px 70px -40px rgba(0, 0, 0, .9), 0 0 70px -30px rgba(69, 209, 154, .35); }
+.hero.risk-off { border-color: rgba(255, 123, 114, .4); box-shadow: 0 28px 70px -40px rgba(0, 0, 0, .9), 0 0 70px -30px rgba(255, 123, 114, .35); }
+.hero.neutral { border-color: rgba(242, 193, 78, .38); box-shadow: 0 28px 70px -40px rgba(0, 0, 0, .9), 0 0 70px -30px rgba(242, 193, 78, .28); }
+.hero-main { flex: 1 1 420px; min-width: 0; }
+.regime-label { margin: 2px 0 10px; font-size: clamp(46px, 8vw, 68px); font-weight: 750; line-height: 1; letter-spacing: -.035em; }
+.hero.risk-on .regime-label { color: var(--pos); }
+.hero.risk-off .regime-label { color: var(--neg); }
+.hero.neutral .regime-label { color: var(--neutral); }
+.regime-label .dot { display: inline-block; width: 12px; height: 12px; margin-right: 16px; border-radius: 50%; background: currentColor; box-shadow: 0 0 20px currentColor; vertical-align: .16em; }
+.meta { margin: 0; color: var(--muted); font-size: 13.5px; }
+.meta b { color: var(--text); font-weight: 600; font-variant-numeric: tabular-nums; }
+.score-panel { flex: 1 1 280px; max-width: 380px; align-self: center; }
+.score-head { display: flex; justify-content: space-between; color: var(--muted); font-size: 11.5px; letter-spacing: .1em; text-transform: uppercase; }
+.score-value { margin-top: 2px; font-size: clamp(38px, 5vw, 48px); font-weight: 700; letter-spacing: -.02em; font-variant-numeric: tabular-nums; }
+.scale { position: relative; height: 8px; margin: 18px 0 9px; border-radius: 999px; background: linear-gradient(90deg, #ff7b72 0%, #f2c14e 50%, #45d19a 100%); opacity: .9; }
+.scale-marker { position: absolute; top: 50%; width: 4px; height: 22px; border-radius: 4px; background: #fff; transform: translate(-50%, -50%); box-shadow: 0 0 0 4px rgba(7, 11, 16, .75); }
+.scale-labels { display: flex; justify-content: space-between; color: var(--muted); font-size: 11px; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(178px, 1fr)); gap: 12px; margin-bottom: 20px; }
+.card { padding: 16px 18px; border: 1px solid var(--border); border-radius: 14px; background: var(--panel); }
+.card .k { display: block; color: var(--muted); font-size: 11.5px; letter-spacing: .1em; text-transform: uppercase; }
+.card .v { display: block; margin-top: 9px; font-size: 23px; font-weight: 650; letter-spacing: -.01em; font-variant-numeric: tabular-nums; }
+.card .s { display: block; margin-top: 3px; color: var(--muted); font-size: 12px; }
+.panel { overflow: hidden; border: 1px solid var(--border); border-radius: 16px; background: var(--panel); }
+.panel-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 6px 16px; padding: 17px 20px; border-bottom: 1px solid var(--border); }
+.panel-head h2 { margin: 0; font-size: 15px; letter-spacing: .01em; }
+.panel-head span { color: var(--muted); font-size: 12px; }
+.table-wrap { overflow-x: auto; }
+table { width: 100%; min-width: 760px; border-collapse: collapse; font-size: 13.5px; }
+thead th { padding: 10px 14px; border-bottom: 1px solid var(--border); background: #0c1219; color: var(--muted); font-size: 10.5px; font-weight: 600; letter-spacing: .09em; text-transform: uppercase; text-align: right; white-space: nowrap; }
+thead th:nth-child(-n+3) { text-align: left; }
+tbody td { padding: 11px 14px; border-bottom: 1px solid rgba(31, 42, 55, .55); text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+tbody tr:last-child td { border-bottom: 0; }
+tbody tr:hover td { background: rgba(255, 255, 255, .02); }
+td.rank { width: 46px; color: var(--muted); text-align: left; }
+td.name { font-weight: 550; text-align: left; }
+td.sym { color: var(--muted); font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 12px; text-align: left; }
+.pos { color: var(--pos); }
+.neg { color: var(--neg); }
+.flat { color: var(--muted); }
+footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 20px; margin-top: 22px; padding-top: 16px; border-top: 1px solid var(--border); color: var(--muted); font-size: 12px; }
+@media (max-width: 720px) {
+  .wrap { padding: 30px 14px 24px; }
+  .hero { padding: 22px; }
+  .score-panel { max-width: none; }
+}
+
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="eyebrow">CoinMarketCap · Market Regime</div>
+    <h1>Regime Radar</h1>
+    <p class="tagline">A transparent risk read on the crypto market, computed from breadth and momentum.</p>
+  </header>
+
+  <section class="hero risk-off">
+    <div class="hero-main">
+      <div class="eyebrow">Current regime</div>
+      <div class="regime-label"><span class="dot"></span>Risk-Off</div>
+      <p class="meta">
+        Breadth <b>15%</b> (3/20 coins up in 24h)
+        &nbsp;·&nbsp; Momentum <b>-1.00</b>
+      </p>
+    </div>
+    <div class="score-panel">
+      <div class="score-head"><span>Regime score</span><span>−1 … +1</span></div>
+      <div class="score-value">-0.82</div>
+      <div class="scale" role="img" aria-label="Regime score gauge, -0.82 of 1">
+        <div class="scale-marker" style="left: 9.0%"></div>
+      </div>
+      <div class="scale-labels"><span>Risk-Off</span><span>Neutral</span><span>Risk-On</span></div>
+    </div>
+  </section>
+
+  <section class="cards" aria-label="Market metrics">
+    <article class="card">
+      <span class="k">Total market cap</span>
+      <span class="v">$1.85T</span>
+      <span class="s">Global, all tracked assets</span>
+    </article>
+    <article class="card">
+      <span class="k">Market cap 24h</span>
+      <span class="v neg">-8.92%</span>
+      <span class="s">Total market cap change</span>
+    </article>
+    <article class="card">
+      <span class="k">BTC dominance</span>
+      <span class="v">56.0%</span>
+      <span class="s">Bitcoin share of market cap</span>
+    </article>
+    <article class="card">
+      <span class="k">ETH dominance</span>
+      <span class="v">10.4%</span>
+      <span class="s">Ethereum share of market cap</span>
+    </article>
+    <article class="card">
+      <span class="k">Fear &amp; Greed</span>
+      <span class="v">5</span>
+      <span class="s">Extreme fear</span>
+    </article>
+  </section>
+
+  <section class="panel">
+    <div class="panel-head">
+      <h2>Top 20 by market cap</h2>
+      <span>USD · latest snapshot</span>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Rank</th>
+            <th>Name</th>
+            <th>Symbol</th>
+            <th>Price</th>
+            <th>1h</th>
+            <th>24h</th>
+            <th>7d</th>
+            <th>Market cap</th>
+          </tr>
+        </thead>
+        <tbody>
+<tr><td class="rank">1</td><td class="name">Bitcoin</td><td class="sym">BTC</td><td>$51,617.44</td><td class="neg">-0.94%</td><td class="neg">-12.65%</td><td class="neg">-15.90%</td><td>$1.04T</td></tr>
+<tr><td class="rank">2</td><td class="name">Ethereum</td><td class="sym">ETH</td><td>$1,578.55</td><td class="neg">-0.68%</td><td class="neg">-4.75%</td><td class="neg">-8.70%</td><td>$193.02B</td></tr>
+<tr><td class="rank">3</td><td class="name">Tether USDt</td><td class="sym">USDT</td><td>$0.9982</td><td class="pos">+0.03%</td><td class="neg">-0.05%</td><td class="neg">-0.04%</td><td>$172.37B</td></tr>
+<tr><td class="rank">4</td><td class="name">USDC</td><td class="sym">USDC</td><td>$0.9997</td><td class="pos">+0.01%</td><td class="neg">-0.01%</td><td class="neg">-0.01%</td><td>$68.36B</td></tr>
+<tr><td class="rank">5</td><td class="name">BNB</td><td class="sym">BNB</td><td>$508.69</td><td class="neg">-0.86%</td><td class="neg">-9.42%</td><td class="neg">-9.67%</td><td>$66.90B</td></tr>
+<tr><td class="rank">6</td><td class="name">XRP</td><td class="sym">XRP</td><td>$0.8419</td><td class="neg">-1.05%</td><td class="neg">-9.31%</td><td class="neg">-12.27%</td><td>$53.47B</td></tr>
+<tr><td class="rank">7</td><td class="name">Solana</td><td class="sym">SOL</td><td>$67.61</td><td class="neg">-1.01%</td><td class="neg">-4.94%</td><td class="neg">-6.97%</td><td>$40.09B</td></tr>
+<tr><td class="rank">8</td><td class="name">TRON</td><td class="sym">TRX</td><td>$0.2805</td><td class="pos">+0.04%</td><td class="neg">-3.44%</td><td class="neg">-7.93%</td><td>$26.67B</td></tr>
+<tr><td class="rank">9</td><td class="name">Hyperliquid</td><td class="sym">HYPE</td><td>$63.12</td><td class="neg">-1.07%</td><td class="neg">-2.61%</td><td class="neg">-5.00%</td><td>$15.84B</td></tr>
+<tr><td class="rank">10</td><td class="name">Zcash</td><td class="sym">ZEC</td><td>$908.10</td><td class="neg">-1.03%</td><td class="pos">+16.68%</td><td class="pos">+19.61%</td><td>$15.43B</td></tr>
+<tr><td class="rank">11</td><td class="name">Dogecoin</td><td class="sym">DOGE</td><td>$0.0557</td><td class="neg">-0.51%</td><td class="neg">-3.64%</td><td class="neg">-3.36%</td><td>$8.75B</td></tr>
+<tr><td class="rank">12</td><td class="name">UNUS SED LEO</td><td class="sym">LEO</td><td>$9.18</td><td class="pos">+0.04%</td><td class="neg">-1.57%</td><td class="pos">+0.95%</td><td>$8.44B</td></tr>
+<tr><td class="rank">13</td><td class="name">Monero</td><td class="sym">XMR</td><td>$350.87</td><td class="neg">-0.42%</td><td class="neg">-10.76%</td><td class="neg">-24.61%</td><td>$6.61B</td></tr>
+<tr><td class="rank">14</td><td class="name">Chainlink</td><td class="sym">LINK</td><td>$8.52</td><td class="neg">-0.58%</td><td class="neg">-4.21%</td><td class="neg">-10.60%</td><td>$6.53B</td></tr>
+<tr><td class="rank">15</td><td class="name">Cardano</td><td class="sym">ADA</td><td>$0.1395</td><td class="neg">-0.61%</td><td class="neg">-3.95%</td><td class="neg">-7.90%</td><td>$5.14B</td></tr>
+<tr><td class="rank">16</td><td class="name">Ethena USDe</td><td class="sym">USDe</td><td>$0.9993</td><td class="pos">+0.03%</td><td class="neg">-0.03%</td><td class="neg">-0.05%</td><td>$4.72B</td></tr>
+<tr><td class="rank">17</td><td class="name">NEAR Protocol</td><td class="sym">NEAR</td><td>$3.33</td><td class="neg">-0.95%</td><td class="pos">+1.45%</td><td class="pos">+6.95%</td><td>$4.37B</td></tr>
+<tr><td class="rank">18</td><td class="name">Dai</td><td class="sym">DAI</td><td>$0.9997</td><td class="pos">+0.04%</td><td class="pos">+0.02%</td><td class="neg">-0.01%</td><td>$4.28B</td></tr>
+<tr><td class="rank">19</td><td class="name">Stellar</td><td class="sym">XLM</td><td>$0.1144</td><td class="neg">-0.63%</td><td class="neg">-5.37%</td><td class="neg">-10.68%</td><td>$4.06B</td></tr>
+<tr><td class="rank">20</td><td class="name">Bitcoin Cash</td><td class="sym">BCH</td><td>$201.88</td><td class="neg">-0.70%</td><td class="neg">-5.62%</td><td class="neg">-6.58%</td><td>$4.06B</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <footer>
+    <span>Generated 2026-12-04T04:20:22Z</span>
+    <span>Data source: CoinMarketCap Pro API · Live data</span>
+  </footer>
+</div>
+</body>
+</html>

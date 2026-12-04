@@ -1,0 +1,215 @@
+{
+  "global": {
+    "total_market_cap_usd": 3180000000000,
+    "total_volume_24h_usd": 118400000000,
+    "total_market_cap_24h_change": 2.35,
+    "btc_dominance": 60.1,
+    "eth_dominance": 12.9
+  },
+  "fear_greed": {
+    "value": 61,
+    "classification": "Greed"
+  },
+  "coins": [
+    {
+      "rank": 1,
+      "name": "Bitcoin",
+      "symbol": "BTC",
+      "price_usd": 96400.0,
+      "percent_change_1h": 0.21,
+      "percent_change_24h": 1.85,
+      "percent_change_7d": 4.62,
+      "market_cap_usd": 1910000000000
+    },
+    {
+      "rank": 2,
+      "name": "Ethereum",
+      "symbol": "ETH",
+      "price_usd": 3420.0,
+      "percent_change_1h": 0.14,
+      "percent_change_24h": 2.4,
+      "percent_change_7d": 5.1,
+      "market_cap_usd": 411000000000
+    },
+    {
+      "rank": 3,
+      "name": "XRP",
+      "symbol": "XRP",
+      "price_usd": 2.18,
+      "percent_change_1h": 0.55,
+      "percent_change_24h": 3.1,
+      "percent_change_7d": 8.2,
+      "market_cap_usd": 124500000000
+    },
+    {
+      "rank": 4,
+      "name": "Tether",
+      "symbol": "USDT",
+      "price_usd": 1.0002,
+      "percent_change_1h": -0.01,
+      "percent_change_24h": 0.02,
+      "percent_change_7d": 0.01,
+      "market_cap_usd": 120000000000
+    },
+    {
+      "rank": 5,
+      "name": "BNB",
+      "symbol": "BNB",
+      "price_usd": 612.4,
+      "percent_change_1h": 0.32,
+      "percent_change_24h": 1.1,
+      "percent_change_7d": 2.8,
+      "market_cap_usd": 89300000000
+    },
+    {
+      "rank": 6,
+      "name": "Solana",
+      "symbol": "SOL",
+      "price_usd": 188.7,
+      "percent_change_1h": -0.45,
+      "percent_change_24h": -1.2,
+      "percent_change_7d": 3.4,
+      "market_cap_usd": 88200000000
+    },
+    {
+      "rank": 7,
+      "name": "USDC",
+      "symbol": "USDC",
+      "price_usd": 0.9999,
+      "percent_change_1h": -0.01,
+      "percent_change_24h": 0.01,
+      "percent_change_7d": -0.02,
+      "market_cap_usd": 60800000000
+    },
+    {
+      "rank": 8,
+      "name": "Dogecoin",
+      "symbol": "DOGE",
+      "price_usd": 0.1684,
+      "percent_change_1h": 0.38,
+      "percent_change_24h": 2.75,
+      "percent_change_7d": 6.1,
+      "market_cap_usd": 24600000000
+    },
+    {
+      "rank": 9,
+      "name": "Cardano",
+      "symbol": "ADA",
+      "price_usd": 0.611,
+      "percent_change_1h": -0.22,
+      "percent_change_24h": -0.85,
+      "percent_change_7d": 1.2,
+      "market_cap_usd": 21400000000
+    },
+    {
+      "rank": 10,
+      "name": "TRON",
+      "symbol": "TRX",
+      "price_usd": 0.2278,
+      "percent_change_1h": 0.08,
+      "percent_change_24h": 0.64,
+      "percent_change_7d": 1.75,
+      "market_cap_usd": 19800000000
+    },
+    {
+      "rank": 11,
+      "name": "Chainlink",
+      "symbol": "LINK",
+      "price_usd": 22.6,
+      "percent_change_1h": 0.61,
+      "percent_change_24h": 4.2,
+      "percent_change_7d": 9.35,
+      "market_cap_usd": 15700000000
+    },
+    {
+      "rank": 12,
+      "name": "Avalanche",
+      "symbol": "AVAX",
+      "price_usd": 24.8,
+      "percent_change_1h": -0.34,
+      "percent_change_24h": -2.1,
+      "percent_change_7d": 0.85,
+      "market_cap_usd": 13900000000
+    },
+    {
+      "rank": 13,
+      "name": "Stellar",
+      "symbol": "XLM",
+      "price_usd": 0.386,
+      "percent_change_1h": 0.19,
+      "percent_change_24h": 1.95,
+      "percent_change_7d": 4.4,
+      "market_cap_usd": 11600000000
+    },
+    {
+      "rank": 14,
+      "name": "Sui",
+      "symbol": "SUI",
+      "price_usd": 3.35,
+      "percent_change_1h": 0.92,
+      "percent_change_24h": 5.6,
+      "percent_change_7d": 12.4,
+      "market_cap_usd": 10900000000
+    },
+    {
+      "rank": 15,
+      "name": "Toncoin",
+      "symbol": "TON",
+      "price_usd": 4.1,
+      "percent_change_1h": -0.11,
+      "percent_change_24h": -0.4,
+      "percent_change_7d": -1.6,
+      "market_cap_usd": 10200000000
+    },
+    {
+      "rank": 16,
+      "name": "Shiba Inu",
+      "symbol": "SHIB",
+      "price_usd": 0.0000166,
+      "percent_change_1h": 0.47,
+      "percent_change_24h": 3.3,
+      "percent_change_7d": 7.8,
+      "market_cap_usd": 9800000000
+    },
+    {
+      "rank": 17,
+      "name": "Polkadot",
+      "symbol": "DOT",
+      "price_usd": 5.9,
+      "percent_change_1h": -0.28,
+      "percent_change_24h": -1.75,
+      "percent_change_7d": -3.2,
+      "market_cap_usd": 9000000000
+    },
+    {
+      "rank": 18,
+      "name": "Litecoin",
+      "symbol": "LTC",
+      "price_usd": 94.5,
+      "percent_change_1h": -0.15,
+      "percent_change_24h": -0.55,
+      "percent_change_7d": 0.4,
+      "market_cap_usd": 7100000000
+    },
+    {
+      "rank": 19,
+      "name": "Bitcoin Cash",
+      "symbol": "BCH",
+      "price_usd": 348.2,
+      "percent_change_1h": 0.26,
+      "percent_change_24h": 0.9,
+      "percent_change_7d": 2.15,
+      "market_cap_usd": 6900000000
+    },
+    {
+      "rank": 20,
+      "name": "Hedera",
+      "symbol": "HBAR",
+      "price_usd": 0.145,
+      "percent_change_1h": 0.33,
+      "percent_change_24h": 2.05,
+      "percent_change_7d": 5.25,
+      "market_cap_usd": 6300000000
+    }
+  ]
+}

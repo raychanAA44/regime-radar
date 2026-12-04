@@ -1,0 +1,2 @@
+# Optional: the program falls back to urllib if requests is not installed.
+requests>=2.28
